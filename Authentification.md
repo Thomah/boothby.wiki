@@ -2,7 +2,7 @@
 
 ![general behaviour authentification](https://user-images.githubusercontent.com/8972383/52777481-36fd7380-3044-11e9-91f1-42d72ffcef85.png)
 
-![authentication](https://user-images.githubusercontent.com/8972383/52777491-3e248180-3044-11e9-9ddf-a2bf0b6bf6c1.png)
+![authentication](https://user-images.githubusercontent.com/8972383/52945443-071adc80-3372-11e9-8078-21a7c35f1281.png)
 
 ![api calls](https://user-images.githubusercontent.com/8972383/52777560-6613e500-3044-11e9-8072-2d9ed74229c4.png)
 
